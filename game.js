@@ -719,7 +719,7 @@ function drawHUD() {
   }
 }
 function drawBigScope() {
-  ctx.fillStyle = 'rgba(0,0,0,.82)'; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = 'rgba(0,0,0,.84)'; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#020304'; ctx.fillRect(0, 0, W, 72);
   var v = S.sel;
   drawScope(560, 372, 300, v, true);
   ctx.textAlign = 'left'; ctx.font = F(30, 'bold'); ctx.fillStyle = '#f2dca6';
